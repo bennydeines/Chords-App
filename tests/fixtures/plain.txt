@@ -1,0 +1,19 @@
+G              D
+Erste Zeile im ersten Absatz
+Em             C
+Zweite Zeile im ersten Absatz
+
+C              G
+Das ist der Teil der wiederkommt
+D              G
+Und zwar mit gleichem Text
+
+G              D
+Dritter Absatz mit anderem Text
+Em             C
+Der hier so weiter geht
+
+C              G
+Das ist der Teil der wiederkommt
+D              G
+Und zwar mit gleichem Text

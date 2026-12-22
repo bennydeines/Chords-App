@@ -1,0 +1,16 @@
+[Verse]
+
+G         D
+
+Zeile eins mit Abstand
+
+Em        C
+
+Zeile zwei mit Abstand
+
+
+[Chorus]
+
+C         G
+
+Zeile drei mit Abstand

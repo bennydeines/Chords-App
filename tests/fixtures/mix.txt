@@ -1,0 +1,207 @@
+=== songselect
+Silent Night
+Words: Joseph Mohr
+Music: Franz Gruber
+Key - Bb | Tempo - 90 | Time - 3/4
+
+VERSE 1
+Bb
+Silent night, holy night
+F7               Bb
+All is calm, all is bright
+Eb              Bb
+Round yon virgin mother and child
+F              Bb  Gm
+Sleep in heavenly peace
+
+INSTRUMENTAL
+| Bb / / | F/A / / | Gm7 / / | Ebmaj7 / / |
+
+VERSE 2 (2X)
+Bb
+Silent night, holy night
+F7               Bb
+Shepherds quake at the sight
+
+CCLI Song # 27862
+© Public Domain
+=== labels
+Oh Susanna - Stephen Foster
+Capo on 3rd fret
+Standard tuning
+
+Intro: C G C (x2)
+
+Verse 1:
+  C                            G
+I come from Alabama with my banjo on my knee
+    C                         G       C
+I'm going to Louisiana my true love for to see
+
+Chorus:
+F          C              G
+Oh Susanna oh don't you cry for me
+         C                              G     C
+For I've come from Alabama with my banjo on my knee
+
+Solo: | C | C | G | G | N.C. |
+
+Verse 2:
+  C                               G
+It rained all night the day I left the weather it was dry
+
+Repeat Chorus x2
+=== paren
+[Verse]
+(Am) Greensleeves was (G) all my joy
+(Am) Greensleeves was (E7) my delight
+(Am) Greensleeves was my (G) heart of gold
+And (Am) who but my (E) lady Green(Am)sleeves
+=== germ
+Stille Nacht
+Kapo: 2. Bund
+
+1. Strophe
+G                  D7       G
+Stille Nacht, heilige Nacht
+C                 G       H7
+Nur das traute hochheilige Paar
+C              G     Em
+Holder Knabe im lockigen Haar
+
+Refrain:
+D7                    G   Hm
+Schlaf in himmlischer Ruh
+
+Zwischenspiel: G D/F# Em C
+
+2. Strophe
+G
+Stille Nacht heilige Nacht
+C            H7    Em
+Hirten erst kund gemacht
+=== fiss
+Der Mond ist aufgegangen
+fis    cis7   fis
+Der Mond ist aufgegangen
+A     E     A
+Die goldnen Sternlein prangen
+D      E    fis   gis7b5 cis
+Am Himmel hell und klar
+=== tabmix
+Romance - Anonymous
+Tuning: Standard
+
+Intro
+     Em
+e|--7--7--7--|--7--5--3--|--3--2--0--|--0--3--7--|
+B|---0--0--0-|---0--0--0-|---0--0--0-|---0--0--0-|
+G|----0--0--0|----0--0--0|----0--0--0|----0--0--0|
+D|-----------|-----------|-----------|-----------|
+A|-----------|-----------|-----------|-----------|
+E|0----------|0----------|0----------|0----------|
+
+      1  &  a  2  &  a
+E|--12--12--12--|
+B|----0---0---0-|
+G|--------------|
+D|--------------|
+A|--------------|
+E|--0-----------|  x2
+
+Verse
+Em              Am
+Some words are here to sing
+B7              Em
+Under the tab we wrote
+=== bass
+Bassline in G
+Tuning: E A D G
+
+[Main Riff]
+G|----------------|--------------2-|
+D|------2-5-------|------2-5---5---|
+A|--2-5-----5-2---|--2-5-----------|
+E|3-------------3-|3---------------|
+=== dropd
+Riff
+Tuning: Drop D (DADGBE)
+
+e|----------------|
+B|----------------|
+G|----------------|
+D|0-0---3-0-5-----|
+A|0-0---3-0-5-----|
+D|0-0-0-3-0-5-5~--|
+PM---|   PM-----|
+=== nolabel
+-----0-------0-----|-----0-------0-----|
+---1---1---1---1---|---1---1---1---1---|
+-0-------0---------|-0-------0---------|
+---------------2---|---------------2---|
+-3-----------------|-3-----------------|
+-------------------|-------------------|
+=== trail
+Scarborough Fair
+[Verse 1]
+Am                    G         Am
+Are you going to Scarborough Fair
+C        Am    C   D     Am
+Parsley sage rosemary and thyme
+        C                    Bm7b5   E7sus4  E7
+Remember me to one who lives there
+Am      G    F#ø     G      Am
+She once was a true love of mine
+
+[Instrumental]
+Am  G  Am  /  C  Am  C  D  Am  (2x)
+
+C* = x32013
+Am7  x02010
+Asus2/G# 402200
+=== chordie
+Down By The Riverside
+Gonna [G]lay down my burden [G7]
+Down by the river[D7]side, down by the river[G]side
+{comment: Chorus}
+{soc}
+I ain't gonna [D]study [D7]war no [G]more
+{eoc}
+=== mobile
+Amazing Grace
+by John Newton
+
+12.345 Aufrufe
+Schwierigkeit: Anfänger
+Stimmung: E A D G B E
+Tonart: G
+Kapo: kein Kapo
+
+Akkorde
+G  C  D  Em
+
+Strumming
+80 bpm
+1 & 2 & 3 & 4 &
+
+[Strophe 1]
+G            C        G
+Amazing Grace how sweet the sound
+                   D
+That saved a wretch like me
+
+[Zwischenteil]
+Em D/F# G Asus4 A7
+
+[Refrain]
+C            G
+My chains are gone
+=== kurz
+A
+A B C
+A Dm
+A child is born
+E
+Am I the one
+A E
+Be with me
