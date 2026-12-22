@@ -37,7 +37,7 @@ Auch `.txt`- und ChordPro-Dateien lassen sich einlesen, mehrere auf einmal.
 
 ## Veröffentlichen
 
-Die App besteht nur aus statischen Dateien. In GitHub unter **Settings → Pages** als Quelle **Deploy from a branch** und den Branch mit der App wählen, Ordner `/ (root)`.
+In GitHub unter **Settings → Pages** bei **Source** einmal **GitHub Actions** wählen. Danach veröffentlicht `.github/workflows/pages.yml` die App bei jeder Änderung an `main`, sofern die Tests durchlaufen.
 
 ## Entwickeln
 
